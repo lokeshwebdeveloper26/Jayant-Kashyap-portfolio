@@ -64,11 +64,16 @@ export const modelData: ModelData = {
   instagram: "jjayant_",
 
   ecommerce: [
-  /**{
+  {
     name: "Flipkart",
-    url: "https://www.flipkart.com/",
-    description: "Shop featured products and collections.",
-  },*/
+    url: "https://www.flipkart.com/product/p/itme?pid=KPBHR6TJBSCBMF3G",
+    description: "Shop featured products and collections. Cubby Boys Casual T-shirt Jeans (Multicolor)",
+  },
+  {
+    name: "Flipkart",
+    url: "https://www.flipkart.com/frolic-boys-casual-t-shirt-shorts/p/itmc96b2f77f10d7?pid=KPBHQRAP2YV4UAGH",
+    description: "Shop featured products and collections. Frolic Boys Casual T-shirt Shorts (Light Blue)",
+  },
 ],
 
   /**
@@ -300,6 +305,16 @@ export const modelData: ModelData = {
     },
     {
       src: "/portfolio/gallery-42.JPG",
+      alt: "Jayant  Kashyap lifestyle portrait",
+      category: "Casual",
+    },
+    {
+      src: "/portfolio/gallery-43.JPG",
+      alt: "Jayant  Kashyap commercial portfolio",
+      category: "Commercial",
+    },
+    {
+      src: "/portfolio/gallery-44.JPG",
       alt: "Jayant  Kashyap lifestyle portrait",
       category: "Casual",
     },
